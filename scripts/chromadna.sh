@@ -6,7 +6,7 @@ REPO_ROOT="$(cd -- "${SCRIPT_DIR}/.." && pwd)"
 PYTHON_BIN="${PYTHON:-python3}"
 
 if ! command -v "${PYTHON_BIN}" >/dev/null 2>&1; then
-  echo "ChromaDNA requires Python 3.10+ (set PYTHON to your interpreter)." >&2
+  echo "ChromaDNA requires Python 3.11+ (set PYTHON to your interpreter)." >&2
   exit 127
 fi
 

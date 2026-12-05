@@ -12,7 +12,7 @@ Please keep changes focused, testable, and honest about rendering limitations.
 
 ## Development setup
 
-Requirements: Python 3.10 or newer. Node.js 22.20+ and npm are only needed to test the optional multi-agent setup helper.
+Requirements: Python 3.11 or newer. Node.js 22.20+ and npm are only needed to test the optional multi-agent setup helper.
 
 ```bash
 git clone https://github.com/ThanhNguyxnOrg/chromadna.git
@@ -44,7 +44,7 @@ python scripts/smoke_test_wheel.py
 
 The wheel smoke test installs the built wheel into an isolated environment outside the checkout and checks that the bundled catalog can be read. Do not claim a packaging change is verified if this step was skipped.
 
-CI tests Python 3.10, 3.11, and 3.12 on Ubuntu, Windows, and macOS. Please include the exact command and result in your pull request description.
+CI tests Python 3.11 and 3.12 on Ubuntu, Windows, and macOS. Please include the exact command and result in your pull request description.
 
 ## Where changes belong
 
@@ -75,7 +75,7 @@ The community importer is a **manual maintainer tool**, not a scheduled GitHub A
 
 ## Code and documentation guidelines
 
-- Preserve Python 3.10 compatibility.
+- Preserve Python 3.11 compatibility.
 - Add type hints to new public functions and keep errors actionable.
 - Validate finite numeric inputs and filesystem paths at public interfaces.
 - Keep CLI, MCP, and library behavior consistent.

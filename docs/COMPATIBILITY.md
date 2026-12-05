@@ -115,7 +115,7 @@ A future cloud service needs authenticated users, upload handling, per-user isol
 
 ## Installation and verification requirements
 
-- Python 3.10+, `uv`, Node.js 22.20+, and npm.
+- Python 3.11+, `uv`, Node.js 22.20+, and npm.
 - The GitHub repository is public; cloning does not require GitHub authentication.
 - The setup script does not publish packages, create releases, make the repository public, or change Git history.
 - It does not install client applications that are missing.

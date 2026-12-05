@@ -22,7 +22,7 @@ Repository: https://github.com/ThanhNguyxnOrg/chromadna
 
 1. Inspect the current workspace and operating system. If this repository is already checked out, use that checkout. Otherwise, clone the public repository URL without requiring GitHub authentication. Do not ask the user to paste passwords, access tokens, SSH private keys, or other secrets. If cloning fails, verify the URL, network connectivity, Git availability, and any organization-level access restrictions; do not assume the repository is private.
 2. Read README.md, docs/COMPATIBILITY.md, skills/chromadna/SKILL.md, and pyproject.toml before making changes.
-3. Check for Python 3.10+, uv, Node.js 22.20+, and npm. Install only missing prerequisites when the environment and package manager permit it; otherwise give exact installation instructions. Do not replace existing runtimes or alter unrelated environment settings.
+3. Check for Python 3.11+, uv, Node.js 22.20+, and npm. Install only missing prerequisites when the environment and package manager permit it; otherwise give exact installation instructions. Do not replace existing runtimes or alter unrelated environment settings.
 4. From the repository root, run:
    - node scripts/setup.mjs --skills --dry-run
    - Review the Skill installation plan.
