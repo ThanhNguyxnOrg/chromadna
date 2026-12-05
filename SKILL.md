@@ -2,7 +2,7 @@
 name: chromadna
 description: Extract and blend Lightroom and Adobe Camera Raw preset color profiles, analyze and match photo color, compile XMP presets, render approximate previews, and export 3D .cube LUTs. Use for Lightroom presets, Camera Raw looks, film emulation, photo color matching, XMP, LUT, and preset-library mining.
 license: MIT
-compatibility: Requires Python 3.10+, project dependencies, and access to input files on the machine running the CLI or MCP server.
+compatibility: Requires Python 3.11+, project dependencies, and access to input files on the machine running the CLI or MCP server.
 metadata:
   version: "1.0.1"
   repository: "ThanhNguyxnOrg/chromadna"

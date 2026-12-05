@@ -17,7 +17,7 @@
   <a href="https://github.com/ThanhNguyxnOrg/chromadna/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/ThanhNguyxnOrg/chromadna?display_name=tag"></a>
   <a href="https://github.com/ThanhNguyxnOrg/chromadna/releases"><img alt="Release date" src="https://img.shields.io/github/release-date/ThanhNguyxnOrg/chromadna"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/ThanhNguyxnOrg/chromadna"></a>
-  <a href="pyproject.toml"><img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white"></a>
+  <a href="pyproject.toml"><img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ ChromaDNA extracts reusable color settings from supported Lightroom / Camera Raw
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.11+
 - Node.js 22.20+ and npm for the optional multi-agent setup command.
 - uv for MCP server execution.
 - Git (the public repository can be cloned without a GitHub account).
